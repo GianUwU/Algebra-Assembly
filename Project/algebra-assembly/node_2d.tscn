@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://dm3tboesg1mmt"]
+
+[ext_resource type="Texture2D" uid="uid://c8recbup4ipah" path="res://icon.svg" id="1_wtcfe"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wtcfe"]
+bounce = 1.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y32ns"]
+size = Vector2(130, 128)
+
+[node name="Node2D" type="Node2D" unique_id=1009825087]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1639722806]
+physics_material_override = SubResource("PhysicsMaterial_wtcfe")
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=812225878]
+position = Vector2(287, 278)
+texture = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=45435915]
+position = Vector2(287, 278)
+shape = SubResource("RectangleShape2D_y32ns")
+
+[node name="Label" type="Label" parent="RigidBody2D" unique_id=1082600555]
+offset_left = 398.0
+offset_top = 244.0
+offset_right = 549.0
+offset_bottom = 293.0
+text = "This is a stupid Test
+:D"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="RigidBody2D2" type="RigidBody2D" parent="." unique_id=392603615]
+position = Vector2(-70, 187)
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D2" unique_id=1997833430]
+position = Vector2(287, 278)
+texture = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D2" unique_id=645867382]
+position = Vector2(287, 278)
+shape = SubResource("RectangleShape2D_y32ns")
+
+[node name="RigidBody2D3" type="RigidBody2D" parent="." unique_id=769877147]
+position = Vector2(99, 235)
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D3" unique_id=404089482]
+position = Vector2(287, 278)
+texture = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D3" unique_id=170848404]
+position = Vector2(287, 278)
+shape = SubResource("RectangleShape2D_y32ns")
+
+[node name="RigidBody2D4" type="RigidBody2D" parent="." unique_id=5834457]
+position = Vector2(268, 283)
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D4" unique_id=997111798]
+position = Vector2(287, 278)
+texture = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D4" unique_id=1691120831]
+position = Vector2(287, 278)
+shape = SubResource("RectangleShape2D_y32ns")
+
+[node name="RigidBody2D5" type="RigidBody2D" parent="." unique_id=473748989]
+position = Vector2(475, 199)
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D5" unique_id=1259459606]
+position = Vector2(287, 278)
+texture = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D5" unique_id=1731145865]
+position = Vector2(287, 278)
+shape = SubResource("RectangleShape2D_y32ns")
